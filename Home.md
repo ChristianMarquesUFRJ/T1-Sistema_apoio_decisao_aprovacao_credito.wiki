@@ -1,9 +1,5 @@
 # Sistema de apoio à aprovação de Crédito
 
-## Sumário
-- [Batata](#batata)
-
-<!-- toc -->
 ## 1. Pré-processamento
 ## 2. Seleção de atributos
 ## 3. Implementação
@@ -11,5 +7,4 @@
 ### 3.2. Script
 ### 3.3. Ajustes e hiperparâmetros
 ## 4. Análise geral do desempenho
-## Batata
 
