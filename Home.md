@@ -11,5 +11,5 @@
 ### 3.2. Script
 ### 3.3. Ajustes e hiperparâmetros
 ## 4. Análise geral do desempenho
-## 0. Batata
+## Batata
 
