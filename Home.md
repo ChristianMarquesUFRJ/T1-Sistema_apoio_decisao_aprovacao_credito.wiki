@@ -1,7 +1,7 @@
 # Sistema de apoio à aprovação de Crédito
 
 ## Sumário
-- [Batata](#heading)
+- [Batata](#batata)
 
 <!-- toc -->
 ## 1. Pré-processamento
